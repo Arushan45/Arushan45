@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="profile.jpg" alt="Profile Picture" width="200" style="border-radius:50%">
-</p>
-
 # Hi there 👋 I'm Arushan Ravikaran  
 
 🎓 **Chemical & Process Engineering Undergraduate** | 🌍 Jaffna, Sri Lanka  
@@ -63,10 +59,31 @@
 
 ---
 
-## 📊 GitHub Stats  
+## 📊 GitHub Analytics  
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Arushan45&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arushan45&layout=compact&theme=tokyonight" alt="Top Languages" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Arushan45&show_icons=true&theme=tokyonight&rank_icon=github" alt="GitHub Stats" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arushan45&layout=compact&theme=tokyonight" alt="Top Languages" height="180"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Arushan45&theme=tokyonight&hide_border=false" alt="GitHub Streak" height="180"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Arushan45&theme=tokyo-night" alt="GitHub Activity Graph"/>
+</p>
+
+---
+
+## ⚡ Fun Visuals  
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Arushan45&theme=tokyonight&no-frame=true&margin-w=10&row=1" alt="GitHub Trophies"/>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,matlab,git,github,powershell,azure,cpp" />
 </p>
 
 ---
